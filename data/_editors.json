@@ -1,27 +1,27 @@
 [
     {
-        "role": "owner",
-        "name": "List Owner",
+        "role": "Owner",
+        "name": "TrainWave",
         "link": "https://www.youtube.com/@Prometheus_Alt"
     },
     {
-        "role": "admin",
-        "name": "List Admin",
+        "role": "Admin",
+        "name": "Momo",
         "link": "https://www.youtube.com/@Prometheus_Alt"
     },
     {
-        "role": "helper",
-        "name": "List Helper",
+        "role": "Helper",
+        "name": "N/A",
         "link": "https://www.youtube.com/@Prometheus_Alt"
     },
     {
-        "role": "trial",
-        "name": "Trial List Helper",
+        "role": "Trial",
+        "name": "N/A",
         "link": "https://www.youtube.com/@Prometheus_Alt"
     },
     {
-        "role": "dev",
-        "name": "List Coder",
+        "role": "Dev",
+        "name": "N/a",
         "link": "https://www.youtube.com/@Prometheus_Alt"
     }
 ]
