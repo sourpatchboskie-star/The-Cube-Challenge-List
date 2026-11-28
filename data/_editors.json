@@ -2,26 +2,26 @@
     {
         "role": "owner",
         "name": "Momo",
-        "link": "https://www.youtube.com/@TrainWaave"
+        "link": "https://www.youtube.com/@Zynx-gmd"
     },
     {
         "role": "admin",
         "name": "N/A",
-        "link": "https://www.youtube.com/@Zynx-gmd"
+        "link": "N/A"
     },
     {
         "role": "helper",
         "name": "N/A",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "link": "N/A"
     },
     {
         "role": "trial",
         "name": "N/A",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "link": "N/A"
     },
     {
         "role": "dev",
         "name": "N/a",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "link": "N/A"
     }
 ]
