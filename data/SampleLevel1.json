@@ -9,11 +9,6 @@
     "password": "Free To Copy",
      "enjoyment": "50",
     "records": [
-        {
-            "user": "Momo",
-            "link": "https://www.youtube.com/watch?v=Hnmb8sH01aU",
-            "percent": 100,
-            "hz": 240
-        }
+        
     ]
 }
