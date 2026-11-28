@@ -126,7 +126,7 @@ export default {
                     <p>
                         Once a level falls onto the Legacy List, we accept records for it for 24 hours after it falls off, then afterwards we never accept records for said level
                     </p>
-                    <h3>Level Uploading Requirements</h3>
+                    <h3>Level Creation Requirements</h3>
                      <p>
                         Make your level have effort put into it, like it was built in 3 days and not 2 seconds
                         Ex:(No glow, Dont fade options turned on)
