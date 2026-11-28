@@ -1,11 +1,11 @@
 [
     {
-        "role": "Owner",
+        "role": "owner",
         "name": "TrainWave",
         "link": "https://www.youtube.com/@TrainWaave"
     },
     {
-        "role": "Admin",
+        "role": "admin",
         "name": "Momo",
         "link": "https://www.youtube.com/@Zynx-gmd"
     },
