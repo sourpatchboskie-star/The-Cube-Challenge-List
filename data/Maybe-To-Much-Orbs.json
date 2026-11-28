@@ -8,6 +8,12 @@
     "percentToQualify": "88",
     "password": "Free To Copy",
     "records": [
-        
+                   {
+            "user": "Avrix",
+            "link": "https://www.youtube.com/watch?v=ha2TFqI0U9c",
+            "percent": 100,
+            "hz": 300
+        }
+
     ]
 }
