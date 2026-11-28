@@ -8,11 +8,17 @@
     "percentToQualify": "88",
     "password": "Free To Copy",
     "records": [
-                   {
+        {
             "user": "Avirx",
             "link": "https://www.youtube.com/watch?v=codkntpTnnY",
             "percent": 100,
             "hz": 300
+        },
+        {
+            "user": "TrainWave",
+            "link": "https://youtu.be/sn_hzppBAIM",
+            "percent": 100,
+            "hz": 165
         }
     ]
 }
