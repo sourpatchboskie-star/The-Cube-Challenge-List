@@ -128,11 +128,10 @@ export default {
                     </p>
                     <h3>Level Uploading Requirements</h3>
                      <p>
-                        Make your level have effort put into it, like it was built in 3 days and not 2 seconds
-                        Ex:(No glow, Dont fade options turned on)
+                        Make your level have effort put into it, Ex:(No glow, Dont fade options turned on)
                     </p>
                      <p>
-                        No Consistancy jumps, Ex (three on the same jumps in a row)
+                        No Consistancy jumps, Ex:(three on the same jumps in a row)
                     </p>
                 </div>
             </div>
