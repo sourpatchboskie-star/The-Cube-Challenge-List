@@ -1,1 +1,18 @@
-
+{
+    "id": 153169509,
+    "name": "Aetertrain",
+    "author": "BennnnnnyBoi",
+    "creators": [],
+    "verifier": "BennnnnnyBoi",
+    "verification": "https://youtu.be/G4tBVbZoPNA",
+    "percentToQualify": "53",
+    "password": "Free To Copy",
+    "records": [
+                   {
+            "user": "TrainWave",
+            "link": "https://youtu.be/qd-r_j9ZiSE",
+            "percent": 100,
+            "hz": 165
+        }
+    ]
+}
