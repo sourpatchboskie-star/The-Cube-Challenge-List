@@ -56,7 +56,7 @@ export default {
                         </li>
                         <li>
                             <div class="type-title-sm">Alternation</div>
-                            <p>{{ level.password || 'Not Allowed' }}</p>
+                            <p>{{ level.alternation || 'Not Allowed' }}</p>
                         </li>
                     </ul>
                     <h2>Records</h2>
