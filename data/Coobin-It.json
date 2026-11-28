@@ -9,6 +9,11 @@
     "password": "Free To Copy",
      "enjoyment": "50",
     "records": [
-        
+                          {
+            "user": "Avirx",
+            "link": "https://www.youtube.com/watch?v=3-y3UMwUIjk",
+            "percent": 100,
+            "hz": 300
+        }
     ]
 }
