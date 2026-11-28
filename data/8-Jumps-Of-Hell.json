@@ -9,7 +9,18 @@
     "password": "Free To Copy",
      "enjoyment": "50",
     "records": [
-        
+              {
+            "user": "TrainWave",
+            "link": "https://www.youtube.com/watch?v=Kw4B2166ctY",
+            "percent": 100,
+            "hz": 165
+        },
+                      {
+            "user": "Avirx",
+            "link": "https://www.youtube.com/watch?v=FKU3qoTd2lk",
+            "percent": 100,
+            "hz": 300
+        }
         
     ]
 }
