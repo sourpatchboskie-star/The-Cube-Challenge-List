@@ -9,7 +9,13 @@
     "password": "Free To Copy",
      "alternation": "Not Allowed",
     "records": [
-        
+       
+          {
+            "user": "TrainWave",
+            "link": "https://youtu.be/nBo-Av-2dJ0",
+            "percent": 100,
+            "hz": 165
+        }
         
     ]
 }
