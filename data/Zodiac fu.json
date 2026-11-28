@@ -1,1 +1,18 @@
-
+{
+    "id": 153170647,
+    "name": "Zodiac fu",
+    "author": "BrixdupGMD",
+    "creators": [],
+    "verifier": "BrixdupGMD",
+    "verification": "https://youtu.be/HYob1XcI9hQ",
+    "percentToQualify": "75",
+    "password": "Free To Copy",
+    "records": [
+                   {
+            "user": "TrainWave",
+            "link": "https://youtu.be/ub_u8GLZrlU",
+            "percent": 100,
+            "hz": 165
+        }
+    ]
+}
