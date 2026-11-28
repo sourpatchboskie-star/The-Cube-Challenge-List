@@ -1,1 +1,18 @@
-
+{
+    "id": 153180345,
+    "name": "Solar cube",
+    "author": "BrixdupGMD",
+    "creators": [],
+    "verifier": "BrixdupGMD",
+    "verification": "https://youtu.be/X0yCXLuAtPU",
+    "percentToQualify": "88",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "TrainWave",
+            "link": "https://youtu.be/G2AOYe2Y6R0",
+            "percent": 100,
+            "hz": 165
+        }
+    ]
+}
